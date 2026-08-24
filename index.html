@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BellaVie Cosméticos — Beleza que floresce da natureza</title>
+<meta name="description" content="BellaVie Cosméticos: cuidados naturais formulados à mão, com ingredientes puros e um ritual de beleza que respeita sua pele e o planeta.">
+<link rel="icon" href="logo.png" type="image/png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ CURSOR / GRAIN OVERLAY ============ -->
+<div class="grain"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#topo" class="brand-mark" aria-label="BellaVie Cosméticos — início">
+      <img src="logo.png" alt="BellaVie Cosméticos" class="brand-mark__img">
+      <span class="brand-mark__text">BellaVie</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#essencia">Essência</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Histórias</a>
+      <a href="#contato" class="main-nav__cta">Fale conosco</a>
+    </nav>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="topo">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="hero__emblem" id="hero-emblem">
+      <svg viewBox="0 0 320 320" class="emblem-svg" aria-hidden="true">
+        <circle class="emblem-ring" cx="160" cy="160" r="118" />
+        <g class="emblem-laurel emblem-laurel--left">
+          <path d="M60 190 C40 170, 35 140, 48 108" class="laurel-stem"/>
+          <path d="M48 108 C36 112, 24 108, 16 96" class="laurel-leaf"/>
+          <path d="M52 128 C40 130, 28 124, 22 112" class="laurel-leaf"/>
+          <path d="M55 150 C42 150, 30 142, 26 130" class="laurel-leaf"/>
+          <path d="M58 172 C45 170, 34 160, 32 148" class="laurel-leaf"/>
+        </g>
+        <g class="emblem-laurel emblem-laurel--right">
+          <path d="M260 190 C280 170, 285 140, 272 108" class="laurel-stem"/>
+          <path d="M272 108 C284 112, 296 108, 304 96" class="laurel-leaf"/>
+          <path d="M268 128 C280 130, 292 124, 298 112" class="laurel-leaf"/>
+          <path d="M265 150 C278 150, 290 142, 294 130" class="laurel-leaf"/>
+          <path d="M262 172 C275 170, 286 160, 288 148" class="laurel-leaf"/>
+        </g>
+      </svg>
+      <img src="logo.png" alt="" class="emblem-logo" aria-hidden="true">
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow hero-reveal">Cosméticos naturais &middot; feitos à mão</p>
+      <h1 class="hero__title">
+        <span class="hero-reveal">Uma bela</span>
+        <span class="hero-reveal hero__title--accent">vida começa</span>
+        <span class="hero-reveal">na sua pele.</span>
+      </h1>
+      <p class="hero__subtitle hero-reveal">Fórmulas puras, extraídas de plantas e óleos essenciais,
+        criadas em pequenos lotes para revelar o brilho que já é seu.</p>
+      <div class="hero__actions hero-reveal">
+        <a href="#produtos" class="btn btn--gold">Descobrir produtos</a>
+        <a href="#essencia" class="btn btn--ghost">Nossa história</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-label">Role</span>
+    </div>
+  </section>
+
+  <!-- ============ DIVIDER ============ -->
+  <div class="branch-divider" data-branch></div>
+
+  <!-- ============ ESSÊNCIA / SOBRE ============ -->
+  <section class="essencia" id="essencia">
+    <div class="essencia__media reveal-up">
+      <div class="essencia__frame">
+        <img src="https://picsum.photos/seed/bellavie-botanicals/900/1100" alt="Ingredientes botânicos usados nas fórmulas BellaVie" loading="lazy">
+      </div>
+      <span class="essencia__frame-line" aria-hidden="true"></span>
+    </div>
+
+    <div class="essencia__text">
+      <p class="eyebrow reveal-up">Nossa essência</p>
+      <h2 class="section-title reveal-up">Do jardim ao <em>vidro âmbar.</em></h2>
+      <p class="reveal-up">A BellaVie nasceu de um caderno de receitas de família e da teimosia de
+        provar que a natureza já sabe cuidar da pele melhor do que qualquer laboratório apressado.
+        Cada fórmula passa por semanas de maceração a frio, sem atalhos, sem pressa.</p>
+      <p class="reveal-up">Trabalhamos com produtores locais, colhemos na estação certa e engarrafamos
+        em pequenos lotes numerados — para que você saiba exatamente quando e como aquele frasco
+        nasceu.</p>
+
+      <ul class="stat-row reveal-up">
+        <li><strong>+12</strong><span>anos de formulação artesanal</span></li>
+        <li><strong>98%</strong><span>ingredientes de origem vegetal</span></li>
+        <li><strong>0</strong><span>testes em animais</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="branch-divider branch-divider--reverse" data-branch></div>
+
+  <!-- ============ PRODUTOS ============ -->
+  <section class="produtos" id="produtos">
+    <div class="section-heading">
+      <p class="eyebrow reveal-up">A coleção</p>
+      <h2 class="section-title reveal-up">Rituais para cada momento do dia</h2>
+    </div>
+
+    <div class="produto-grid">
+
+      <article class="produto-card reveal-up">
+        <div class="produto-card__image">
+          <img src="https://picsum.photos/seed/bellavie-oleo/700/900" alt="Óleo facial Aurora BellaVie" loading="lazy">
+        </div>
+        <div class="produto-card__info">
+          <p class="produto-card__cat">Óleo facial</p>
+          <h3>Aurora</h3>
+          <p class="produto-card__desc">Rosa mosqueta, semente de romã e vitamina E para um véu de luz ao acordar.</p>
+          <div class="produto-card__foot">
+            <span class="produto-card__price">R$ 189</span>
+            <a href="#contato" class="produto-card__link">Ver detalhes →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="produto-card reveal-up">
+        <div class="produto-card__image">
+          <img src="https://picsum.photos/seed/bellavie-serum/700/900" alt="Sérum Bruma de Jade BellaVie" loading="lazy">
+        </div>
+        <div class="produto-card__info">
+          <p class="produto-card__cat">Sérum concentrado</p>
+          <h3>Bruma de Jade</h3>
+          <p class="produto-card__desc">Chá verde, centela asiática e niacinamida para firmeza e viço contínuo.</p>
+          <div class="produto-card__foot">
+            <span class="produto-card__price">R$ 219</span>
+            <a href="#contato" class="produto-card__link">Ver detalhes →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="produto-card reveal-up">
+        <div class="produto-card__image">
+          <img src="https://picsum.photos/seed/bellavie-balm/700/900" alt="Bálsamo Terra Dourada BellaVie" loading="lazy">
+        </div>
+        <div class="produto-card__info">
+          <p class="produto-card__cat">Bálsamo noturno</p>
+          <h3>Terra Dourada</h3>
+          <p class="produto-card__desc">Manteiga de karité, camomila e óleo de cenoura para reparo enquanto você dorme.</p>
+          <div class="produto-card__foot">
+            <span class="produto-card__price">R$ 165</span>
+            <a href="#contato" class="produto-card__link">Ver detalhes →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="produto-card reveal-up">
+        <div class="produto-card__image">
+          <img src="https://picsum.photos/seed/bellavie-agua/700/900" alt="Água floral Pétala BellaVie" loading="lazy">
+        </div>
+        <div class="produto-card__info">
+          <p class="produto-card__cat">Água floral</p>
+          <h3>Pétala</h3>
+          <p class="produto-card__desc">Destilado de rosas e hamamélis para tonificar e acalmar em um só borrifo.</p>
+          <div class="produto-card__foot">
+            <span class="produto-card__price">R$ 129</span>
+            <a href="#contato" class="produto-card__link">Ver detalhes →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="branch-divider" data-branch></div>
+
+  <!-- ============ DIFERENCIAIS ============ -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="section-heading">
+      <p class="eyebrow reveal-up">Por que a BellaVie</p>
+      <h2 class="section-title reveal-up">Beleza com raiz</h2>
+    </div>
+
+    <div class="diferencial-grid">
+      <div class="diferencial-card reveal-up">
+        <span class="diferencial-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 4C14 12 8 22 8 30a16 16 0 0032 0c0-8-6-18-16-26Z"/></svg>
+        </span>
+        <h3>Origem vegetal</h3>
+        <p>Óleos prensados a frio e extratos de plantas cultivadas sem agrotóxicos, colhidos na estação certa.</p>
+      </div>
+
+      <div class="diferencial-card reveal-up">
+        <span class="diferencial-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M8 24c6-10 14-15 16-15s10 5 16 15c-6 10-14 15-16 15S14 34 8 24Z"/><circle cx="24" cy="24" r="5"/></svg>
+        </span>
+        <h3>Cruelty-free</h3>
+        <p>Nenhuma fórmula é testada em animais — do primeiro rascunho ao frasco final na sua estante.</p>
+      </div>
+
+      <div class="diferencial-card reveal-up">
+        <span class="diferencial-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 6l4 12h13l-10 8 4 12-11-8-11 8 4-12-10-8h13Z"/></svg>
+        </span>
+        <h3>Lotes pequenos</h3>
+        <p>Produzimos em pequenas bateladas numeradas, para garantir frescor e potência em cada gota.</p>
+      </div>
+
+      <div class="diferencial-card reveal-up">
+        <span class="diferencial-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 4a20 20 0 100 40 20 20 0 000-40Zm0 6a14 14 0 110 28 14 14 0 010-28Z"/></svg>
+        </span>
+        <h3>Embalagem consciente</h3>
+        <p>Vidro âmbar reciclável e recarregável, porque um ritual de beleza também cuida do planeta.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="branch-divider branch-divider--reverse" data-branch></div>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="section-heading">
+      <p class="eyebrow reveal-up">Histórias de quem usa</p>
+      <h2 class="section-title reveal-up">Peles reais, rituais reais</h2>
+    </div>
+
+    <div class="depoimento-track" id="depoimento-track">
+      <blockquote class="depoimento-card reveal-up">
+        <p>“O óleo Aurora virou o último passo da minha noite. Acordo com a pele calma, sem
+          precisar de dez produtos diferentes.”</p>
+        <footer><strong>Marina T.</strong><span>usa BellaVie há 2 anos</span></footer>
+      </blockquote>
+
+      <blockquote class="depoimento-card reveal-up">
+        <p>“Sensível a tudo a vida inteira. O Bruma de Jade foi o primeiro sérum que não me
+          deixou vermelha nem uma vez.”</p>
+        <footer><strong>Camila R.</strong><span>pele sensível</span></footer>
+      </blockquote>
+
+      <blockquote class="depoimento-card reveal-up">
+        <p>“Dá pra sentir que tem gente por trás da marca. Os lotes numerados, o cheiro de
+          erva real — nada parece de prateleira de shopping.”</p>
+        <footer><strong>Luiza F.</strong><span>cliente desde o lançamento</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER / CONTATO ============ -->
+  <section class="newsletter" id="contato">
+    <div class="newsletter__inner reveal-up">
+      <p class="eyebrow">Fique por dentro</p>
+      <h2 class="section-title">Receba os novos lotes antes de todo mundo</h2>
+      <p class="newsletter__sub">Um e-mail por mês, no máximo — com lançamentos, bastidores da
+        produção e um desconto de boas-vindas.</p>
+
+      <form class="newsletter__form" id="newsletter-form">
+        <input type="email" required placeholder="seu-email@exemplo.com" aria-label="Seu e-mail">
+        <button type="submit" class="btn btn--gold">Quero receber</button>
+      </form>
+      <p class="newsletter__note" id="newsletter-note" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <a href="#topo" class="brand-mark brand-mark--footer">
+      <img src="logo.png" alt="BellaVie Cosméticos">
+      <span class="brand-mark__text">BellaVie</span>
+    </a>
+
+    <nav class="footer-nav">
+      <a href="#essencia">Essência</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Histórias</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <a href="#" aria-label="WhatsApp">WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <span>&copy; 2026 BellaVie Cosméticos. Todos os direitos reservados.</span>
+    <span>Feito à mão, do início ao fim.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
